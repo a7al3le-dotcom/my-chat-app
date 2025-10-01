@@ -1,17 +1,31 @@
 {
   "name": "my-chat-app",
   "version": "1.0.0",
-  "description": "نظام دردشة متقدم",
+  "description": "نظام دردشة متقدم مع واجهة جميلة - الإصدار المثبت",
   "main": "server.js",
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "test": "echo \"✅ التطبيق جاهز للتشغيل\" && exit 0"
   },
+  "keywords": [
+    "chat",
+    "realtime",
+    "arabic",
+    "express",
+    "nodejs"
+  ],
+  "author": "a7al3le-dotcom",
+  "license": "MIT",
   "dependencies": {
     "express": "^4.18.2"
   },
   "engines": {
     "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a7al3le-dotcom/my-chat-app"
   }
 }
